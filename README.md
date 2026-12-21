@@ -23,7 +23,5 @@ Computer Science & Cloud Computing undergrad building backend services, analytic
   <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Kritis11/Kritis11/output/github-contribution-grid-snake.svg">
 </picture>
 
----
 
-#### 📊 GitHub Metrics
-![GitHub Metrics](./github-metrics.svg)
+
