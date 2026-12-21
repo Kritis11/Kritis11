@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./accessgranted.jpeg" alt="Access Granted Banner" width="100%" height="260" />
+  <img src="./assets/cat.gif" alt="Cat Banner" width="100%" />
 
   <h1>Hi there, I'm Kriti 👋</h1>
 
