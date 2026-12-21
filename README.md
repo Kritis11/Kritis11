@@ -1,4 +1,4 @@
-<img src="./assets/Universe.gif" alt="Universe Banner" width="100%" />
+<img src="./assets/Universe.gif" alt="Universe Banner" width="100%" height="260" style="object-fit: cover;" />
 
 ### Hi there, I'm Kriti 👋
 
