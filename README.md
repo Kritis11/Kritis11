@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/Universe.gif" alt="Universe Banner" width="100%" height="260" />
+  <img src="./accessgranted.jpeg" alt="Access Granted Banner" width="100%" height="260" />
 
   <h1>Hi there, I'm Kriti 👋</h1>
 
