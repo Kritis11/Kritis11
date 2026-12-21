@@ -1,3 +1,5 @@
+<img src="./assets/Universe" alt="Universe Banner" width="100%" />
+
 ### Hi there, I'm Kriti 👋
 
 Computer Science & Cloud Computing undergrad building backend services, analytics tools, and full-stack apps.
