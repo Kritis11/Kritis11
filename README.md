@@ -52,7 +52,7 @@
  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Kritis11&show_icons=true&hide_border=true&hide_rank=true&bg_color=1F2937&title_color=F472B6&icon_color=EC4899&text_color=D1D5DB" alt="Kriti's GitHub Stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kritis11&layout=compact&hide_border=true&bg_color=1F2937&title_color=F472B6&text_color=D1D5DB" alt="Top Languages" />
   <br />
-  <img src="https://streak-stats.demolab.com?user=Kritis11&hide_border=true&background=1F2937&ring=EC4899&fire=F472B6&currStreakLabel=F472B6&sideLabels=D1D5DB&currStreakNum=F9A8D4&sideNums=E5E7EB&dates=9CA3AF&stroke=374151" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com?user=Kritis11&hide_border=true&background=1F2937&ring=EC4899&fire=F472B6&currStreakLabel=F472B6&sideLabels=D1D5DB&currStreakNum=F9A8D4&sideNums=E5E7EB&dates=9CA3AF&stroke=374151&timezone=Asia/Kolkata&v=2" alt="GitHub Streak" />
 </div>
 
 ---
